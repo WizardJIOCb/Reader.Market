@@ -36,7 +36,7 @@ npm run build
 
 # Restart the application
 echo "Restarting application..."
-pm2 restart all
+systemctl restart wz-reader-market.service && systemctl is-active --quiet wz-reader-market.service || exit 1
 
 echo "Deployment completed successfully!"
 echo "Check: https://reader.market/git-to-gpt"
